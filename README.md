@@ -1,4 +1,4 @@
-# Heart Stroke Predictor ❤️
+# Heart Disease Predictor ❤️
 
 ## Project Overview
 A machine learning application that predicts
