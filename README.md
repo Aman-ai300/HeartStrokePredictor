@@ -1,5 +1,4 @@
-
-# Heart Stroke Predictor
+# Heart Stroke Predictor ❤️
 
 ## Project Overview
 A machine learning application that predicts
@@ -11,7 +10,6 @@ health parameters.
 - Pandas
 - NumPy
 - Scikit-learn
-- Logistic Regression
 - Streamlit
 - Google Colab
 
@@ -39,7 +37,7 @@ health parameters.
 - Logistic Regression
 - K-Nearest Neighbors (KNN)
 - Decision Tree
-- Support Vector Machine
+- Support Vector Machine (SVM)
 - Naive Bayes
 
 ### Final Model
